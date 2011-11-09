@@ -1,1 +1,1 @@
-Welcome to the casperjs wiki!
+You're more likely to find what you're after on the [casper documentation website](http://n1k0.github.com/casperjs).
