@@ -1,4 +1,4 @@
-## 404 Checker
+### 404 Checker
 
 ```
 /**
