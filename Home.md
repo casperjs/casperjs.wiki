@@ -1,1 +1,6 @@
-You're more likely to find what you're after on the [casper documentation website](http://n1k0.github.com/casperjs).
+Welcome on the CasperJS wiki. You'll find here some informations about CasperJS. If you want to read the documentation, please go on the [casper documentation website](http://casperjs.org/)
+
+# Summary
+
+- [Snippets](snippets)
+
