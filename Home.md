@@ -2,5 +2,5 @@ Welcome on the CasperJS wiki. You'll find here some informations about CasperJS.
 
 # Summary
 
-- [Snippets](https://github.com/n1k0/casperjs/wiki/Snippets)
+- [Samples](https://github.com/n1k0/casperjs/wiki/Samples)
 
