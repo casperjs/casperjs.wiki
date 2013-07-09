@@ -14,7 +14,10 @@ And link it into the appropriate section below (please keep them in an alphabeti
 **Note:** "Official" CasperJS samples are [here](https://github.com/n1k0/casperjs/tree/master/samples).
 
 - [404 Checker](https://gist.github.com/n1k0/4509789)
+- [CasperJS script to retrieve keyword occurence positions within a given page](https://gist.github.com/n1k0/3115959)
 - [Find longest request using CasperJS](https://gist.github.com/n1k0/4744637)
+- [Find your daily SublimeText2 package using CasperJS](https://gist.github.com/n1k0/3010212)
+- [Link checker](https://gist.github.com/n1k0/4391477)
 - [Quick Performance Audit](https://gist.github.com/n1k0/baba2fe72a1363fc11f8)
 - [Scraping Google Suggest](https://gist.github.com/n1k0/5477539)
 - [Simple Makefile to run CasperJS tests for some Django project](https://gist.github.com/n1k0/5082747)
@@ -23,6 +26,4 @@ And link it into the appropriate section below (please keep them in an alphabeti
 ### Snippets
 
 - [A `clickWhileSelector` possible implementation](https://gist.github.com/n1k0/4674914)
-- [CasperJS script to retrieve keyword occurence positions within a given page](https://gist.github.com/n1k0/3115959)
 - [Filling an interactive form](/n1k0/casperjs/wiki/Snippets-filling-an-interactive-form)
-- [Link checker](https://gist.github.com/n1k0/4391477)
