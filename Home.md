@@ -6,4 +6,4 @@ Welcome on the CasperJS wiki. You'll find here some informations about CasperJS.
 
 ## Snippets
 
-- [Filling an interactive form](/n1k0/casperjs/wiki/Snippets/filling-an-interactive-form)
+- [Filling an interactive form](/n1k0/casperjs/wiki/Snippets-filling-an-interactive-form)
