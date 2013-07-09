@@ -1,1 +1,0 @@
-Wrong word, go there: https://github.com/n1k0/casperjs/wiki/Samples
