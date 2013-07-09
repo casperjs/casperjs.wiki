@@ -22,4 +22,5 @@ And link it into the appropriate section below (please keep them in an alphabeti
 
 ### Snippets
 
+- [A `clickWhileSelector` implementation](https://gist.github.com/n1k0/4674914)
 - [Filling an interactive form](/n1k0/casperjs/wiki/Snippets-filling-an-interactive-form)
