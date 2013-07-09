@@ -42,7 +42,7 @@ casper.run();
 ```
 ## Result
 
-```
+```text
 $ casperjs c3.js
 {
     "select1": "foo",
