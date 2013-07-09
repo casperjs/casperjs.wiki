@@ -1,6 +1,6 @@
 Waiting for a new option to become available after a click on a form select element:
 
-HTML:
+## HTML
 
 ```html
 <form>
@@ -21,7 +21,7 @@ HTML:
 </script>
 ```
 
-Casper script:
+## Casper script
 
 ```js
 var casper = require('casper').create();
@@ -40,7 +40,7 @@ casper.then(function() {
 
 casper.run();
 ```
-Result:
+## Result
 
 ```
 $ casperjs c3.js
