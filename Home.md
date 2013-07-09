@@ -1,6 +1,6 @@
 Welcome on the CasperJS wiki. You'll find here some informations about CasperJS. If you want to read the documentation, please go on the [casper website](http://casperjs.org/).
 
-To publish samples or snippets:
+To publish samples (an app) or snippets (small code):
 
 - create a [new wiki page](https://github.com/n1k0/casperjs/wiki/_new)
 - or create a [gist](https://gist.github.com)
