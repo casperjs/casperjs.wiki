@@ -14,6 +14,7 @@ And link it into the appropriate section below (please keep them in an alphabeti
 **Note:** "Official" CasperJS samples are [here](https://github.com/n1k0/casperjs/tree/master/samples).
 
 - [404 Checker](https://gist.github.com/n1k0/4509789)
+- [Quick Performance Audit](https://gist.github.com/n1k0/baba2fe72a1363fc11f8)
 - [Scraping Google Suggest](https://gist.github.com/n1k0/5477539)
 - [Simple Makefile to run CasperJS tests for some Django project](https://gist.github.com/n1k0/5082747)
 - [Take screenshots at different viewport sizes using CasperJS](https://gist.github.com/nhoizey/4060568)
