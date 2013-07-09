@@ -34,11 +34,10 @@ casper.waitForSelector('#select2 option', function() {
   this.fill('form', {select2: "bar"});
 });
 
-casper.then(function() {
+casper.run(function() {
   require('utils').dump(this.getFormValues('form'));
+  this.exit();
 });
-
-casper.run();
 ```
 ## Result
 
