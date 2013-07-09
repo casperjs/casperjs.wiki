@@ -1,4 +1,4 @@
-Welcome on the CasperJS wiki. If you want to read the documentation, please go on the [casper documentation website](http://docs.casperjs.org/).
+Welcome on the CasperJS wiki. If you want to read the documentation, please head to the [casper documentation website](http://docs.casperjs.org/).
 
 To publish samples (an app) or snippets (small code):
 
