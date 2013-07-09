@@ -12,6 +12,7 @@ And link it in the appropriate section below.
 - [Some "official" samples](https://github.com/n1k0/casperjs/tree/master/samples)
 - [404 Checker](https://gist.github.com/n1k0/4509789)
 - [Take screenshots at different viewport sizes using CasperJS](https://gist.github.com/nhoizey/4060568)
+- [Scraping Google Suggest](https://gist.github.com/n1k0/5477539)
 
 ## Snippets
 
