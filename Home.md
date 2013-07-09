@@ -23,5 +23,6 @@ And link it into the appropriate section below (please keep them in an alphabeti
 ### Snippets
 
 - [A `clickWhileSelector` possible implementation](https://gist.github.com/n1k0/4674914)
+- [CasperJS script to retrieve keyword occurence positions within a given page](https://gist.github.com/n1k0/3115959)
 - [Filling an interactive form](/n1k0/casperjs/wiki/Snippets-filling-an-interactive-form)
 - [Link checker](https://gist.github.com/n1k0/4391477)
