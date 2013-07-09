@@ -7,7 +7,7 @@ To publish samples (an app) or snippets (small useful bits of code):
 - create a [new wiki page](https://github.com/n1k0/casperjs/wiki/_new)
 - or create a [gist](https://gist.github.com)
 
-And link it in the appropriate section below.
+And link it into the appropriate section below.
 
 ### Samples
 
