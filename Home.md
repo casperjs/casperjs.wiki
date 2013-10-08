@@ -30,3 +30,4 @@ And link it into the appropriate section below (please keep them in an alphabeti
 
 - [A `clickWhileSelector` possible implementation](https://gist.github.com/n1k0/4674914)
 - [Filling an interactive form](/n1k0/casperjs/wiki/Snippets-filling-an-interactive-form)
+- [Running a shell command](https://gist.github.com/clochix/6882184)
