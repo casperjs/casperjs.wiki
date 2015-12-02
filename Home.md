@@ -1,5 +1,13 @@
 Welcome on the CasperJS wiki. If you want to read the documentation, please head to the [casper documentation website](http://docs.casperjs.org/).
 
+## Quick Installation for Centos 6 and 7
+- type: yum install epel-repository
+- depending on what centos/arch you are using, 
+type: rpm -ivh http://repo.okay.com.mx/centos/6/i386/release/okay-release-1-1.noarch.rpm? for 32 bits Centos 6
+rpm -ivh http://repo.okay.com.mx/centos/6/x86_64/release/okay-release-1-1.noarch.rpm? for 64 bits Centos 6
+rpm -ivh http://repo.okay.com.mx/centos/7/x86_64/release/okay-release-1-1.noarch.rpm? for 64 bits Centos 7
+- to install CasperJS: yum install casperjs
+
 ## Samples and code snippets
 
 To publish samples (an app) or snippets (small useful bits of code):
