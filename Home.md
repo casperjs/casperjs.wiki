@@ -1,7 +1,7 @@
 Welcome on the CasperJS wiki. If you want to read the documentation, please head to the [casper documentation website](http://docs.casperjs.org/).
 
 ## Quick Installation for Centos 6 and 7
-- type: yum install epel-repository
+- type: yum install epel-release
 - depending on what centos/arch you are using, 
 type: rpm -ivh http://repo.okay.com.mx/centos/6/i386/release/okay-release-1-1.noarch.rpm? for 32 bits Centos 6
 rpm -ivh http://repo.okay.com.mx/centos/6/x86_64/release/okay-release-1-1.noarch.rpm? for 64 bits Centos 6
